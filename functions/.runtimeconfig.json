@@ -1,0 +1,7 @@
+{
+  "firebase": {
+    "projectId": "deliverytracker-blazeplan",
+    "databaseURL": "https://deliverytracker-blazeplan-default-rtdb.firebaseio.com",
+    "storageBucket": "deliverytracker-blazeplan.firebasestorage.app"
+  }
+}

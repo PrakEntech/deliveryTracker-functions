@@ -1,0 +1,64 @@
+stage ('Deploy Firebase Cloud Functions: applyDatabseRules') {
+    build job: 'Deploy_Firebase_Cloud_Functions', parameters:[
+        string(name: 'FUNCTION_TO_DEPLOY', value: "applyDatabaseRules"),
+        string(name: 'MAPS_KEY', value: "$params.MAPS_KEY"),
+        string(name: 'MAUTIC_USERNAME', value: "$params.MAUTIC_USERNAME"),
+        string(name: 'MAUTIC_PASSWORD', value: "$params.MAUTIC_PASSWORD"),
+        string(name: 'DCS', value: "$params.DCS"),
+        string(name: 'Firebase_Real_time_DB_URL', value: "$params.Firebase_Real_time_DB_URL"),
+        string(name: 'Firebase_Storage_Bucket_URL', value: "$params.Firebase_Storage_Bucket_URL"),
+        string(name: 'Environment', value: "$params.Environment")
+  ]
+}
+
+stage ('Deploy Firebase Cloud Functions: onCoordinatesCreated') {
+    build job: 'Deploy_Firebase_Cloud_Functions', parameters:[
+        string(name: 'FUNCTION_TO_DEPLOY', value: "onCoordinatesCreated"),
+        string(name: 'MAPS_KEY', value: "$params.MAPS_KEY"),
+        string(name: 'MAUTIC_USERNAME', value: "$params.MAUTIC_USERNAME"),
+        string(name: 'MAUTIC_PASSWORD', value: "$params.MAUTIC_PASSWORD"),
+        string(name: 'DCS', value: "$params.DCS"),
+        string(name: 'Firebase_Real_time_DB_URL', value: "$params.Firebase_Real_time_DB_URL"),
+        string(name: 'Firebase_Storage_Bucket_URL', value: "$params.Firebase_Storage_Bucket_URL"),
+        string(name: 'Environment', value: "$params.Environment")
+  ]
+}
+
+stage ('Deploy Firebase Cloud Functions: onGoogleMapAddressCreated') {
+    build job: 'Deploy_Firebase_Cloud_Functions', parameters:[
+        string(name: 'FUNCTION_TO_DEPLOY', value: "onGoogleMapAddressCreated"),
+        string(name: 'MAPS_KEY', value: "$params.MAPS_KEY"),
+        string(name: 'MAUTIC_USERNAME', value: "$params.MAUTIC_USERNAME"),
+        string(name: 'MAUTIC_PASSWORD', value: "$params.MAUTIC_PASSWORD"),
+        string(name: 'DCS', value: "$params.DCS"),
+        string(name: 'Firebase_Real_time_DB_URL', value: "$params.Firebase_Real_time_DB_URL"),
+        string(name: 'Firebase_Storage_Bucket_URL', value: "$params.Firebase_Storage_Bucket_URL"),
+        string(name: 'Environment', value: "$params.Environment")
+  ]
+}
+
+stage ('Deploy Firebase Cloud Functions: deleteSignedUrls') {
+    build job: 'Deploy_Firebase_Cloud_Functions', parameters:[
+        string(name: 'FUNCTION_TO_DEPLOY', value: "deleteSignedUrls"),
+        string(name: 'MAPS_KEY', value: "$params.MAPS_KEY"),
+        string(name: 'MAUTIC_USERNAME', value: "$params.MAUTIC_USERNAME"),
+        string(name: 'MAUTIC_PASSWORD', value: "$params.MAUTIC_PASSWORD"),
+        string(name: 'DCS', value: "$params.DCS"),
+        string(name: 'Firebase_Real_time_DB_URL', value: "$params.Firebase_Real_time_DB_URL"),
+        string(name: 'Firebase_Storage_Bucket_URL', value: "$params.Firebase_Storage_Bucket_URL"),
+        string(name: 'Environment', value: "$params.Environment")
+  ]
+}
+
+stage ('Deploy Firebase Cloud Functions: generateSignedUploadUrl') {
+    build job: 'Deploy_Firebase_Cloud_Functions', parameters:[
+        string(name: 'FUNCTION_TO_DEPLOY', value: "generateSignedUploadUrl"),
+        string(name: 'MAPS_KEY', value: "$params.MAPS_KEY"),
+        string(name: 'MAUTIC_USERNAME', value: "$params.MAUTIC_USERNAME"),
+        string(name: 'MAUTIC_PASSWORD', value: "$params.MAUTIC_PASSWORD"),
+        string(name: 'DCS', value: "$params.DCS"),
+        string(name: 'Firebase_Real_time_DB_URL', value: "$params.Firebase_Real_time_DB_URL"),
+        string(name: 'Firebase_Storage_Bucket_URL', value: "$params.Firebase_Storage_Bucket_URL"),
+        string(name: 'Environment', value: "$params.Environment")
+  ]
+}
